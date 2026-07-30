@@ -1,7 +1,12 @@
 import 'package:flutter/material.dart';
 
 class ChatCard extends StatelessWidget {
-  const ChatCard({super.key});
+  final String iconUrl;
+  final String chatName;
+  final String lastMessage;
+  final String date;
+
+  const ChatCard({super.key, required this.iconUrl, required this.chatName, required this.lastMessage, required this.date});
 
   @override
   Widget build(BuildContext context) {
@@ -16,7 +21,7 @@ class ChatCard extends StatelessWidget {
               CircleAvatar(
                 radius: 30,
                 backgroundImage: NetworkImage(
-                  "https://imgs.search.brave.com/CEDtJagJS3zwlYd_PEHySpV2BWbOG5QOQbC5XIkKlPI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJzLmNvbS9p/bWFnZXMvaGQvaXJv/bi1tYW4tcmVwbGlj/YS1hcmMtcmVhY3Rv/ci1wbmctMDYyOTIw/MjQtMzQ0cXIxbnJm/M3g4Y2xway5qcGc",
+                  iconUrl,
                 ),
               ),
               SizedBox(width: 10),
@@ -26,11 +31,11 @@ class ChatCard extends StatelessWidget {
                     .min, // Make sure the main axis doesnt stretch to 100% of screenport
                 children: [
                   Text(
-                    "APIIT MAD - 1",
+                    chatName,
                     style: TextStyle(fontSize: 15, fontWeight: FontWeight.bold),
                   ),
                   Text(
-                    "You were added to this group",
+                    lastMessage,
                     style: TextStyle(fontSize: 10, color: Colors.black38),
                   ),
                 ],
@@ -38,7 +43,7 @@ class ChatCard extends StatelessWidget {
             ],
           ),
           Text(
-            "20/12/2018",
+            date,
             style: TextStyle(fontSize: 10, color: Colors.black38),
           ),
         ],
