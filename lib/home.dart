@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:layouts_1/ChatCard.dart';
 import 'package:layouts_1/IngredientCard.dart';
 
 class HomeScreen extends StatelessWidget {
@@ -11,17 +12,15 @@ class HomeScreen extends StatelessWidget {
         title: const Text('Home Screen'),
         backgroundColor: Colors.blue,
       ),
-      body: Container(
-        color: Colors.yellow,
-        child: Row(
-          mainAxisAlignment: MainAxisAlignment.spaceAround,
-          children: [
-              IngredientCard(icon: Icons.abc_sharp, mainText: "Home", subText: "12 Min"),
-              IngredientCard(icon: Icons.home, mainText: "Prep", subText: "5 Min"),
-              IngredientCard(icon: Icons.app_settings_alt, mainText: "Lol", subText: "5 Sec")
-            ],
-        ),
-      ),
+      body: Column(
+        children: [
+          ChatCard(),
+          ChatCard(),
+          ChatCard(),
+          ChatCard(),
+          ChatCard(),
+        ],
+      )
     );
   }
 }
