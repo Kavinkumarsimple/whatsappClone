@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 class IngredientCard extends StatelessWidget {
+  // Variables --> Named Parameters for this custom widget.
   final String mainText;
   final String subText;
   final IconData icon;
