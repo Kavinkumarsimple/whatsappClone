@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:layouts_1/SettingsScreen.dart';
 import 'package:layouts_1/home.dart';
 
 void main() {
@@ -16,7 +17,7 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: HomeScreen()
+      home: SettingsScreen()
     );
   }
 }

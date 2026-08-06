@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:layouts_1/AboutUs.dart';
 
 class SettingsScreen extends StatelessWidget {
   const SettingsScreen({super.key});
@@ -13,7 +14,20 @@ class SettingsScreen extends StatelessWidget {
       body: Column(
         children: [
           Text("This is the main settings screen"),
-        ],)
+          ElevatedButton(
+            child: Text("Give me something in the console!"),
+            onPressed: () {
+              Navigator.of(context).pushReplacement(
+                MaterialPageRoute<void>(
+                  builder: (context) {
+                    return AboutUs(dataFromPreviousScreen: "Kavin");
+                  } 
+                ),
+              );
+            },
+          ),
+        ],
+      ),
     );
   }
 }
