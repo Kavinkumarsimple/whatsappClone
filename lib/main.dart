@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:layouts_1/InstagramHomeScreen.dart';
 import 'package:layouts_1/SettingsScreen.dart';
 import 'package:layouts_1/home.dart';
 
@@ -17,7 +18,7 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: HomeScreen()
+      home: InstagramHomeScreen()
     );
   }
 }
